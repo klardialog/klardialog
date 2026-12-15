@@ -52,7 +52,7 @@ KlarDialog ist eine Anleitung für einen KI-Dienst, kein eigener vertraulicher B
 
 ## Hintergrund und Projektinformationen
 
-Version 1.1.1 (Skill-Stand 08.12.2026).
+Version 1.1.1 (Literaturstand 15.12.2026; operative Regeln unverändert).
 
 ## Was KlarDialog macht
 
@@ -80,7 +80,7 @@ Eine dauerhafte Einrichtung als eigener GPT oder Claude-Skill ist optional. Sieh
 - `KlarDialog-Start.txt` – Einstiegstext zum Kopieren oder Hochladen
 - `ANLEITUNG.md` – Schritt-für-Schritt-Hilfe
 - `SKILL.md` – die Anweisung: 25 Regeln, fünf Aufgabenarten, drei Kommunikationsmodi, geprüfte Hilfenummern
-- `references/WISSENSCHAFT.md` – neun geprüfte Quellen, Regel-Evidenz-Zuordnung, Grenzen
+- `references/WISSENSCHAFT.md` – 15 geprüfte Quellen, Regel-Evidenz-Zuordnung, Grenzen
 - `references/TESTFAELLE.md` – 28 fiktive Testfälle mit Sollverhalten und Prüfverfahren
 - `references/TESTPROTOKOLL.md` – erster Durchlauf aller 28 Fälle (Selbsttest, kein unabhängiger Test)
 - `KURZFASSUNG_GPT.md` – gekürzte Fassung unter 8000 Zeichen für das Anweisungsfeld eines eigenen GPT in ChatGPT
