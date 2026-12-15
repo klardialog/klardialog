@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check or synchronize the public KlarDialog text copies."""
+"""Check or synchronize the KlarDialog starter text."""
 import argparse
 from pathlib import Path
 
@@ -10,7 +10,7 @@ mode.add_argument("--check", action="store_true")
 mode.add_argument("--write", action="store_true")
 args = parser.parse_args()
 source = (root / "SKILL.md").read_bytes()
-targets = [root / "KlarDialog-Start.txt", root / "docs" / "KlarDialog-Start.txt"]
+targets = [root / "KlarDialog-Start.txt"]
 if not source.strip():
     raise SystemExit("SKILL.md is empty")
 if args.write:
@@ -20,4 +20,4 @@ if args.write:
 mismatches = [str(p.relative_to(root)) for p in targets if not p.is_file() or p.read_bytes() != source]
 if mismatches:
     raise SystemExit("Outdated or missing: " + ", ".join(mismatches))
-print("Both starter files match SKILL.md exactly.")
+print("Starter file matches SKILL.md exactly.")
