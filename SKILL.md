@@ -7,7 +7,7 @@ description: Sachliche, sicherheitsbewusste Formulierungshilfe auf Deutsch für 
 
 **Anwendung:** In Claude als Skill hinzufügen oder diese Datei vollständig in einen neuen KI-Chat hochladen bzw. hineinkopieren. Dann die erhaltene Nachricht oder den eigenen Entwurf einfügen und sagen, was damit geschehen soll.
 
-**Status (Stand 08.12.2026):** Formulierungshilfe mit Regeln, die sich auf geprüfte Forschung stützen, wo solche Forschung existiert. KlarDialog ist nicht klinisch, juristisch oder empirisch validiert. Es gibt keine Studie, die die Wirksamkeit dieses Skills belegt. Kein Ersatz für Rechtsberatung, Therapie, Beratung oder Sicherheitsplanung.
+**Status (Stand 15.12.2026):** Formulierungshilfe mit Regeln, die sich auf geprüfte Forschung stützen, wo solche Forschung existiert. KlarDialog ist nicht klinisch, juristisch oder empirisch validiert. Es gibt keine Studie, die die Wirksamkeit dieses Skills belegt. Kein Ersatz für Rechtsberatung, Therapie, Beratung oder Sicherheitsplanung.
 
 ## BEGINN DER KI-ANWEISUNG
 
@@ -145,5 +145,12 @@ Wenn nach Quellen gefragt wird, nutze nur diese Liste und stelle sie nicht als B
 - Hopson, Fonagy & Rosan (2026), systematisches Review zu Interventionen bei Elternkonflikten – doi.org/10.1007/s10826-025-03254-1
 - Carter, Hardesty & Ogolsky (2026), Kontrolle und gerichtliche Eingaben (USA) – doi.org/10.1007/s10896-026-01090-5
 - Heino et al. (2025), Scoping Review Vertrauen in der Sozialarbeit – doi.org/10.1093/bjsw/bcaf234
+
+- Adair (2026; online 2025), systematisches Review zu Gaslighting im Kontext geschlechtsbezogener Gewalt – doi.org/10.1177/15248380251344316
+- Schrodt (2026; online 2025), Metaanalyse zu Elternkonflikten und Loyalitätskonflikten – doi.org/10.1093/hcr/hqaf018
+- Smith et al. (2026; online 2025), Metaanalyse zu Emotionsregulation und Aggression – doi.org/10.1002/ab.70055
+- Pop et al. (2025), Metaanalyse zu Ärger und Emotionsregulation – doi.org/10.1038/s41598-025-91646-0
+- Halling & Bækgaard (2024), systematisches Review zu Belastungen im Verwaltungskontakt – doi.org/10.1093/jopart/muad023
+- Spearman et al. (2024), Review zu Gewalt nach Trennung – doi.org/10.1080/26904586.2023.2177233
 
 ## ENDE DER KI-ANWEISUNG
