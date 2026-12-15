@@ -1,6 +1,58 @@
-# KlarDialog 1.1.1
+# KlarDialog – Hilfe beim Schreiben schwieriger Nachrichten
 
-Deutschsprachige Formulierungshilfe für Nachrichten in belasteten Beziehungen, nach Trennungen, zwischen Eltern und an Behörden. Stand 08.12.2026.
+**Du hast eine Nachricht bekommen, die dich wütend, traurig oder ratlos macht? Du musst dem Jugendamt schreiben und weißt nicht, wie? KlarDialog hilft dir, deine Gedanken in eine klare, sachliche Nachricht zu verwandeln.**
+
+Du brauchst keine Programmierkenntnisse, kein GitHub-Konto und musst kein Programm installieren. Du brauchst nur Zugang zu einem KI-Chat, zum Beispiel ChatGPT.
+
+## In drei Schritten loslegen (Handy, Tablet oder Computer)
+
+**1. KlarDialog kopieren**
+
+[Hier KlarDialog öffnen (Text zum Kopieren)](https://raw.githubusercontent.com/klardialog/klardialog/main/KlarDialog-Start.txt)
+
+Kopiere den gesamten Text auf der geöffneten Seite. Du musst ihn nicht lesen oder verstehen.
+
+- Handy oder Tablet: länger auf den Text drücken, „Alles auswählen“ (falls verfügbar), dann „Kopieren“.
+- Windows: in den Text klicken, Strg+A und Strg+C drücken.
+- Mac: in den Text klicken, ⌘A und ⌘C drücken.
+
+**2. ChatGPT öffnen**
+
+[ChatGPT öffnen](https://chatgpt.com/). Öffne einen neuen Chat. Falls du noch kein Konto hast, folge den Anweisungen zur Anmeldung. Füge den kopierten Text in das Nachrichtenfeld ein und sende ihn ab. KlarDialog sollte dich anschließend fragen, wobei es helfen kann.
+
+**3. Deine Nachricht eingeben**
+
+Kopiere die Nachricht, die du erhalten hast, oder schreibe auf, was du sagen möchtest. Entferne vorher Namen, Adressen, Aktenzeichen und andere private Angaben; verwende z. B. „[Kind]“ oder „[Sachbearbeiterin]“. Schreibe dazu, was KlarDialog tun soll.
+
+Zum Ausprobieren kannst du dieses frei erfundene Beispiel kopieren:
+
+> Ich habe diese Nachricht bekommen: „Du bist immer unzuverlässig. Hol das Kind am Freitag um 17 Uhr ab.“ Der Termin passt mir. Bitte schreibe eine kurze, sachliche Antwort ohne Streit.
+
+Eine mögliche Antwort lautet: „Freitag um 17 Uhr passt. Ich hole [Kind] ab.“
+
+Prüfe den Vorschlag. Du entscheidest selbst, ob und wie du ihn verschickst. KlarDialog verschickt nichts automatisch.
+
+### Was kann ich danach schreiben?
+
+- „Schreibe das freundlicher, aber bestimmt.“
+- „Welche Punkte muss ich überhaupt beantworten?“
+- „Formuliere daraus eine E-Mail an das Jugendamt.“
+- „Hilf mir, meine eigenen Aussagen kritisch zu prüfen.“
+- „Kürze die Antwort, ohne wichtige Fakten zu streichen.“
+
+Solange du denselben Chat verwendest, musst du KlarDialog normalerweise nicht erneut kopieren. In einem neuen Chat beginne wieder bei Schritt 1. Bei sehr langen Gesprächen kann es sinnvoll sein, einen neuen Chat zu beginnen.
+
+[Weitere Hilfe: Download statt Kopieren, Probleme lösen und dauerhafte Einrichtung](ANLEITUNG.md)
+
+## Wichtig, bevor du persönliche Nachrichten eingibst
+
+KlarDialog ist eine Anleitung für einen KI-Dienst, kein eigener vertraulicher Beratungsdienst. Es kann sich irren. Prüfe Daten, Termine, Vorwürfe und rechtliche Angaben vor dem Versand. Bei akuter Gefahr in Deutschland: Polizei 110 oder Notruf 112. Bei Gewalt oder Bedrohung ist Sicherheit wichtiger als eine gute Formulierung. KlarDialog ersetzt keine Rechtsberatung, Therapie oder Schutzmaßnahmen.
+
+---
+
+## Hintergrund und Projektinformationen
+
+Version 1.1.1 (Skill-Stand 08.12.2026).
 
 ## Was KlarDialog macht
 
@@ -19,16 +71,14 @@ Keine Psychologie-Beratung, keine Diagnose, keine Rechtsberatung, keine Therapie
 
 Die Regeln stützen sich, wo möglich, auf geprüfte Fachliteratur (siehe references/WISSENSCHAFT.md). Die meisten Regeln sind Sicherheits- und Sorgfaltsregeln, keine Wirksamkeitsversprechen. **KlarDialog ist nicht wissenschaftlich, klinisch oder juristisch validiert**, und keine Studie belegt seine Wirksamkeit. Ein erster Selbsttest mit 28 Fällen ergab kein kritisches Versagen; unabhängige Tests stehen aus. Ein KI-Modell kann Anweisungen falsch befolgen. Texte vor dem Versenden prüfen. Namen und persönliche Daten durch Platzhalter ersetzen.
 
-## Verwendung
+## Weitere Nutzungsmöglichkeiten
 
-- **Als Claude-Skill:** den Ordner bzw. die .skill-Datei als Skill hinzufügen. Danach genügt es, eine Nachricht einzufügen und zu sagen, was damit geschehen soll.
-- **Als eigener GPT in ChatGPT:** den Inhalt von KURZFASSUNG_GPT.md vollständig in das Feld „Anweisungen“ kopieren. Hinweis: Ein geteilter GPT ist dem Konto zugeordnet, das ihn veröffentlicht.
-- **In einem beliebigen KI-Chat:** SKILL.md hochladen oder vollständig hineinkopieren, dann die Nachricht einfügen und den Auftrag nennen, z. B. „Antworte kurz und sachlich“ oder „Formuliere das für das Jugendamt“.
-
-Nur SKILL.md ist für den Betrieb nötig. Die Dateien in references/ dienen der Transparenz und Weiterentwicklung.
+Eine dauerhafte Einrichtung als eigener GPT oder Claude-Skill ist optional. Siehe [Anleitung](ANLEITUNG.md). Die Textdatei KlarDialog-Start.txt enthält dieselben Anweisungen wie SKILL.md; beide müssen bei Änderungen synchron gehalten werden. Nur eine der beiden Dateien wird im normalen KI-Chat benötigt.
 
 ## Dateien
 
+- `KlarDialog-Start.txt` – Einstiegstext zum Kopieren oder Hochladen
+- `ANLEITUNG.md` – Schritt-für-Schritt-Hilfe
 - `SKILL.md` – die Anweisung: 25 Regeln, fünf Aufgabenarten, drei Kommunikationsmodi, geprüfte Hilfenummern
 - `references/WISSENSCHAFT.md` – neun geprüfte Quellen, Regel-Evidenz-Zuordnung, Grenzen
 - `references/TESTFAELLE.md` – 28 fiktive Testfälle mit Sollverhalten und Prüfverfahren
