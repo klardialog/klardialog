@@ -6,8 +6,6 @@ Du brauchst keine Programmierkenntnisse, kein GitHub-Konto und musst kein Progra
 
 ## In drei Schritten loslegen (Handy, Tablet oder Computer)
 
-Die [mobile Startseite mit Kopierknopf](https://klardialog.github.io/klardialog/) ist nach Freischaltung von GitHub Pages der einfachste Einstieg. Falls sie noch nicht erreichbar ist, folge den Schritten unten.
-
 **1. KlarDialog kopieren**
 
 [Hier KlarDialog öffnen (Text zum Kopieren)](https://raw.githubusercontent.com/klardialog/klardialog/main/KlarDialog-Start.txt)
@@ -75,7 +73,7 @@ Die Regeln stützen sich, wo möglich, auf geprüfte Fachliteratur (siehe refere
 
 ## Weitere Nutzungsmöglichkeiten
 
-Eine dauerhafte Einrichtung als eigener GPT oder Claude-Skill ist optional. Siehe [Anleitung](ANLEITUNG.md). Die Textdatei KlarDialog-Start.txt enthält dieselben Anweisungen wie SKILL.md; beide sowie docs/KlarDialog-Start.txt müssen bei Änderungen synchron gehalten werden. Siehe [Pflege und Veröffentlichung](PFLEGE.md). Nur eine der beiden Dateien wird im normalen KI-Chat benötigt.
+Eine dauerhafte Einrichtung als eigener GPT oder Claude-Skill ist optional. Siehe [Anleitung](ANLEITUNG.md). Die Textdatei KlarDialog-Start.txt enthält dieselben Anweisungen wie SKILL.md; beide müssen bei Änderungen synchron gehalten werden. Siehe [Pflege](PFLEGE.md). Nur eine der beiden Dateien wird im normalen KI-Chat benötigt.
 
 ## Dateien
 
