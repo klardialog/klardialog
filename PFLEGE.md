@@ -17,3 +17,11 @@ Die Textkopie zusammen mit SKILL.md committen. Auch KURZFASSUNG_GPT.md bei relev
 - Prüfen, ob der vollständige Skill kopiert wurde und die Anleitung verständlich ist.
 - Zwei bis fünf Personen ohne Technikkenntnisse bitten, das fiktive Beispiel ohne Hilfe auszuprobieren. Zeit, Fehler und Rückfragen dokumentieren; keine echten Konfliktnachrichten abfragen.
 - Ziel: erster nutzbarer Chat in etwa 60 Sekunden, sofern ein KI-Zugang bereits vorhanden ist. Kein gemessener Wert.
+
+## Statische Qualitätsprüfung
+
+Vor jedem neuen Commit und vor der Freigabe im Repository-Hauptverzeichnis ausführen:
+
+    python3 scripts/check_quality.py
+
+Das Skript benötigt nur Python 3 und keine externen Pakete. Es prüft Dateisynchronität, Zeichenlimit, Quellen- und Testfall-IDs, DOI-Mengen, README-Zähler, Versionsangaben und lokale Markdown-Dateilinks. Ein Fehler führt zu Exit-Code 1. Externe Links, wissenschaftliche Qualität, Bedienbarkeit und Modellverhalten werden damit nicht geprüft. Modelltests separat mit dem Testkatalog und vollständigem Prüfprotokoll durchführen.
