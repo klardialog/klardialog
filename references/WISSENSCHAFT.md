@@ -93,6 +93,27 @@ Gezielte Nachrecherche nach Gaslighting, parent–child triangulation, emotion r
 
 Gezielte Webrecherche in Verlagsseiten, PubMed/PMC, arXiv und Konferenznachweisen. Suchfelder: spoken/written disagreement, freedom-threatening language, public service encounters Germany, technology-facilitated abuse, AI-mediated conversations, forensic child interviews, social sycophancy. Metadaten und relevante Ergebnis-/Methodenabschnitte geprüft; bei blockiertem Direktaufruf zugängliche indexierte Volltextabschnitte und bibliografische Zweitquelle verwendet (Q17, Q20, Q21). Q22: offen lizenzierte Autorenversion und Konferenznachweis, nicht als geprüfte identische Endfassung ausgegeben. Keine vollständige unabhängige Qualitätsbewertung. Nur eigenständige Zusammenfassungen. Die Zahl der Einzelstudien in den Reviews ist wegen möglicher Überschneidungen nicht addierbar.
 
+## 7. Rechercheprotokoll und offene Kandidaten – 17.12.2026
+
+**Datenbank und Suchlauf:** PubMed/MEDLINE indexierte Treffer; Websuche am 17.12.2026 mit Kombinationen aus `interparental conflict`, `coercive control`, `post-separation abuse`, `emotion regulation`, `narcissism`, `family law` und Jahresfilter 2026. Ergänzend Verlags-/DOI-Metadaten soweit in den Treffern verfügbar. Dies ist ein gezielter Aktualisierungssuchlauf, keine vollständige systematische Datenbanksuche. Keine Trefferzahl, Sensitivität oder Vollständigkeit beansprucht.
+
+**Neue Kandidaten, noch nicht in Q01–Q23 aufgenommen:**
+
+| Kandidat | Bibliografie / DOI | Vorläufige Relevanz | Einschlussentscheidung |
+|---|---|---|---|
+| C01 | Morris E, Bololia L, Pursch B, McInnes K, Sleed M (2026). *Family Ties online help: Pilot evaluation of an online intervention to reduce the impact of parental conflict on children.* DOI: 10.1111/papt.70105. [PubMed](https://pubmed.ncbi.nlm.nih.gov/42768857/) | Pilotstudie; Vorher-Nachher-Messungen und qualitative Rückmeldungen, berichtete Verbesserungen bei kindlichen und elterlichen Outcomes. Kinder nahmen nicht direkt teil; drei Familien schlossen das Programm nicht ab. | **Zurückgestellt:** Volltext- und Lizenznachweis fehlen; Pilotdesign ohne gesicherte Kausalität. |
+| C02 | Meyer S, Reeves E, Walklate S, Fitz-Gibbon K, Chalmers J (2026). *Experiences of Post-Separation Coercive Control: Family Law-Involved Victim-Survivors' Perspectives on Coercion, Litigation Abuse and Financial Impacts.* DOI: 10.1177/10778012261484130. [PubMed](https://pubmed.ncbi.nlm.nih.gov/42684858/) | Qualitative Untersuchung mit 14 Betroffenen in familienrechtlichen Verfahren in Australien; relevant für Sicherheits- und Verfahrenssensibilität. | **Zurückgestellt:** Volltext/Lizenz nicht bestätigt; kleine, geografisch begrenzte qualitative Stichprobe, keine Übertragung auf deutsches Familienrecht. |
+| C03 | Le Griguer Atig F et al. (2026). *Assessing coercive control in intimate partner relationships: psychometric validation and clinical thresholds of a French version of the Coercive Control Screening Scale (CCSS-F).* DOI: 10.1080/20008066.2026.2694186. [PubMed](https://pubmed.ncbi.nlm.nih.gov/42804604/) | Validierungsstudie mit 304 französischsprachigen Frauen, davon 79 aus psychiatrischer Versorgung wegen dokumentierter Partnerschaftsgewalt/Traumafolgen. | **Zurückgestellt:** Volltext-/Lizenzprüfung offen; französische Sprachfassung und weibliche Stichprobe begrenzen Übertragbarkeit; kein Diagnosetool für KlarDialog. |
+| C04 | Jin Y et al. (2026). *The effect of perceived parental psychological control on adolescents' depressive symptoms: the chain mediating role of parent-child conflict frequency and negative emotions.* DOI: 10.1080/09638237.2026.2695954. [PubMed](https://pubmed.ncbi.nlm.nih.gov/42434940/) | Zweiwellige Längsschnittstudie mit 1.774 Jugendlichen; untersucht psychologische Kontrolle, Eltern-Kind-Konflikt und depressive Symptome. | **Zurückgestellt:** Volltext-/Lizenzprüfung offen; einjähriges Beobachtungsdesign, kultureller Kontext China, keine individuelle Kausaldiagnose. |
+
+**Ausgeschlossene bzw. nachrangige Treffer:** Ma et al. (2026), DOI 10.1038/s44271-026-00493-w, explorative Neuroimaging-Studie mit 71 Paaren/131 Erwachsenen; für die konkrete Skill-Kommunikation nur indirekt relevant. Kein Regelupdate. Salo et al. (2025), DOI 10.1016/j.ijpsycho.2025.112581, experimentelle Paar-Konfliktstudie mit 253 Personen; methodisch interessant, aber nicht neu seit der letzten Recherche und Volltextlizenz nicht geprüft.
+
+**Lizenzregel:** PubMed-Indexierung oder kostenloser Abstract bedeutet keine freie Nachnutzung. Kein Kandidat wird als frei lizenzierter Volltext aufgenommen, solange Lizenz und zugängliche Vollfassung nicht am Original bzw. Repositorium bestätigt sind. Keine Textpassagen übernommen.
+
+**Abgleich monatliche Recherche:** Die separate Automatisierung „KlarDialog – Studienrecherche“ ist aktiv; im verfügbaren Laufprotokoll ist noch kein abgeschlossener Recherchelauf dokumentiert. Deshalb lag kein separater Monatsbericht zum Abgleich vor.
+
+**Nächster Arbeitsschritt:** Zuerst T31–T36 sowie Prompt-Injection-, Datenschutz- und Rechtsvorsichts-Fälle in Voll- und Kurzfassung reproduzierbar prüfen; danach alle 36 Fälle als Regression. Anschließend für C01–C04 Volltext und konkrete Lizenz am Verlag/Repositorium prüfen. Keine Q-ID vergeben, bis Einschlusskriterien erfüllt sind.
+
 ## 6. Offene Punkte vor einer Bezeichnung als validiert
 
 - Systematische Literaturübersicht mit dokumentierter Suche und unabhängigem Screening.
