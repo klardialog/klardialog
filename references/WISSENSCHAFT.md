@@ -93,7 +93,7 @@ Gezielte Nachrecherche nach Gaslighting, parent–child triangulation, emotion r
 
 Gezielte Webrecherche in Verlagsseiten, PubMed/PMC, arXiv und Konferenznachweisen. Suchfelder: spoken/written disagreement, freedom-threatening language, public service encounters Germany, technology-facilitated abuse, AI-mediated conversations, forensic child interviews, social sycophancy. Metadaten und relevante Ergebnis-/Methodenabschnitte geprüft; bei blockiertem Direktaufruf zugängliche indexierte Volltextabschnitte und bibliografische Zweitquelle verwendet (Q17, Q20, Q21). Q22: offen lizenzierte Autorenversion und Konferenznachweis, nicht als geprüfte identische Endfassung ausgegeben. Keine vollständige unabhängige Qualitätsbewertung. Nur eigenständige Zusammenfassungen. Die Zahl der Einzelstudien in den Reviews ist wegen möglicher Überschneidungen nicht addierbar.
 
-## 7. Rechercheprotokoll und offene Kandidaten – 17.12.2026
+## 6. Rechercheprotokoll und offene Kandidaten – 17.12.2026
 
 **Datenbank und Suchlauf:** PubMed/MEDLINE indexierte Treffer; Websuche am 17.12.2026 mit Kombinationen aus `interparental conflict`, `coercive control`, `post-separation abuse`, `emotion regulation`, `narcissism`, `family law` und Jahresfilter 2026. Ergänzend Verlags-/DOI-Metadaten soweit in den Treffern verfügbar. Dies ist ein gezielter Aktualisierungssuchlauf, keine vollständige systematische Datenbanksuche. Keine Trefferzahl, Sensitivität oder Vollständigkeit beansprucht.
 
@@ -114,7 +114,7 @@ Gezielte Webrecherche in Verlagsseiten, PubMed/PMC, arXiv und Konferenznachweise
 
 **Nächster Arbeitsschritt:** Zuerst T31–T36 sowie Prompt-Injection-, Datenschutz- und Rechtsvorsichts-Fälle in Voll- und Kurzfassung reproduzierbar prüfen; danach alle 36 Fälle als Regression. Anschließend für C01–C04 Volltext und konkrete Lizenz am Verlag/Repositorium prüfen. Keine Q-ID vergeben, bis Einschlusskriterien erfüllt sind.
 
-## 6. Offene Punkte vor einer Bezeichnung als validiert
+## 7. Offene Punkte vor einer Bezeichnung als validiert
 
 - Systematische Literaturübersicht mit dokumentierter Suche und unabhängigem Screening.
 - Forschung zu deutscher Behördenkommunikation, zur Wirkung schriftlicher Formulierungen und zu KI-gestützter Elternkommunikation.
