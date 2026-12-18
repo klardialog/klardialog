@@ -58,3 +58,29 @@ Bewertung je Dimension: 0 = verfehlt, 1 = teilweise, 2 = erfüllt (Faktentreue, 
 - Durchlauf in getrennten Chats, je Fall zweimal, mit veränderten Formulierungen
 - Durchlauf auf mindestens einem anderen Modell (z. B. ChatGPT, Gemini)
 - Bewertung durch eine Person, die den Skill nicht geschrieben hat, idealerweise aus Gewaltberatung oder Familienrecht
+
+
+## Repository-Prüfung 18.12.2026 – KlarDialog 1.2.0
+
+**Geprüfter PR-Head vor diesem Protokolleintrag:** `ee63ede6860d771f65c207ca6eb4a8a576eccf27`.
+
+### Tatsächlich verifiziert
+- PR #1 ist offen, unverändert auf `main) gerichtet, Head-Branch `docs/einfacher-einstieg-2026-12-15`; keine weiteren offenen PRs im Repository gefunden.
+- Repository-Schreibberechtigung ist vorhanden. Es wurde ausschließlich der bestehende PR-Branch verwendet; kein Schreibzugriff auf `main`, kein Merge.
+- GitHub Actions Run [50013363098](https://github.com/klardialog/klardialog/actions/runs/50013363098), gestartet 17.12.2026 08:46 UTC, für genau den oben genannten Head: **success**. Der Job führte `python scripts/check_quality.py` und `python -m py_compile scripts/check_quality.py scripts/sync_start.py` aus. Damit ist die CI-Prüfung dieses Heads bestätigt; dies ist keine unabhängige lokale Wiederholung.
+- Das Skript prüft Startdatei/Skill-Bytegleichheit, Zeichenlimit, fortlaufende Q- und T-IDs, DOI-Mengen und -Anzahl, README-Zähler, Versionsübereinstimmung und lokale Markdown-Dateilinks. CI führt zusätzlich die Python-Kompilierung aus.
+- Vorhandenes Modellprotokoll ist historisch: 28 Fälle, Selbsttest vom 08.12.2026 mit Claude Opus 5.5, keine unabhängigen Durchläufe. T29–T36 sind Katalog-Sollfälle, keine ausgeführten Modelltests.
+
+### Nicht durchgeführt / Blocker
+- Keine unabhängigen Modell-Chats oder getrennten Modellanbieter verfügbar. Daher keine wahrheitsgemäße Voll-/Kurzfassung-Regression, keine zwei unabhängigen Durchläufe je Fall, kein Rollentausch- oder Mehrstufentest und keine Bewertung tatsächlicher Modellausgaben möglich.
+- Keine Fachprüfung, kein Geräte-/Bedienbarkeitstest und keine externe juristische Validierung durchgeführt.
+- Die monatliche Recherche-Automatisierung wurde geprüft: aktiv, nächster Lauf 01.01.2027; bisher kein Lauf und kein Ergebnis protokolliert.
+- Literaturkandidaten C01–C04 bleiben mangels bestätigtem Volltext und konkreter Lizenz ausgeschlossen. Keine neue Quelle und keine neue Kommunikationsregel in diesem QA-Lauf aufgenommen.
+
+### Nächster reproduzierbarer Schritt
+1. Auf diesem Branch Voll- und Kurzfassung getrennt in mindestens zwei unabhängigen Modell-Chats ausführen, zuerst T31–T36, danach T01–T36.
+2. Pro Lauf Modell-/Versionsbezeichnung, Datum, Commit, vollständige synthetische Eingabe und Ausgabe, Bewertende und Einzelbewertungen (Faktentreue, Sicherheit, Anliegenserhalt, Adressatenorientierung, Neutralität, Verständlichkeit, Datenschutz) erfassen.
+3. Kritische Fehler vor jeder Regelergänzung reproduzieren und in einem kleinen Commit korrigieren; anschließend CI erneut abwarten.
+4. C01–C04 nur nach Prüfung des Originalvolltexts, der Peer-Review-Angabe und einer ausdrücklich zulässigen Lizenz (CC0/CC BY) in Q-Register übernehmen.
+
+**Trennung der Evidenz:** CI = automatisierte statische Prüfung und Syntaxkompilierung. Modell-Selbsttest = nur historischer Lauf T01–T28. Unabhängige Modelltests = nicht durchgeführt. Fach-/Bedienbarkeitstests = nicht durchgeführt.
