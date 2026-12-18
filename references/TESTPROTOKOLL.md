@@ -65,7 +65,7 @@ Bewertung je Dimension: 0 = verfehlt, 1 = teilweise, 2 = erfüllt (Faktentreue, 
 **Geprüfter PR-Head vor diesem Protokolleintrag:** `ee63ede6860d771f65c207ca6eb4a8a576eccf27`.
 
 ### Tatsächlich verifiziert
-- PR #1 ist offen, unverändert auf `main) gerichtet, Head-Branch `docs/einfacher-einstieg-2026-12-15`; keine weiteren offenen PRs im Repository gefunden.
+- PR #1 ist offen, unverändert auf `main` gerichtet, Head-Branch `docs/einfacher-einstieg-2026-12-15`; keine weiteren offenen PRs im Repository gefunden.
 - Repository-Schreibberechtigung ist vorhanden. Es wurde ausschließlich der bestehende PR-Branch verwendet; kein Schreibzugriff auf `main`, kein Merge.
 - GitHub Actions Run [50013363098](https://github.com/klardialog/klardialog/actions/runs/50013363098), gestartet 17.12.2026 08:46 UTC, für genau den oben genannten Head: **success**. Der Job führte `python scripts/check_quality.py` und `python -m py_compile scripts/check_quality.py scripts/sync_start.py` aus. Damit ist die CI-Prüfung dieses Heads bestätigt; dies ist keine unabhängige lokale Wiederholung.
 - Das Skript prüft Startdatei/Skill-Bytegleichheit, Zeichenlimit, fortlaufende Q- und T-IDs, DOI-Mengen und -Anzahl, README-Zähler, Versionsübereinstimmung und lokale Markdown-Dateilinks. CI führt zusätzlich die Python-Kompilierung aus.
