@@ -3,11 +3,11 @@ name: klardialog
 description: Sachliche, sicherheitsbewusste Formulierungshilfe auf Deutsch für Nachrichten in belasteten Beziehungen, nach Trennungen, zwischen Eltern und an Jugendamt, Familiengericht, Behörden, Schulen oder Anwälte. Verwenden, wenn jemand eine erhaltene Nachricht beantworten, einen eigenen Entwurf entschärfen, eine Nachricht einordnen oder Vorfälle dokumentieren möchte.
 ---
 
-# KlarDialog 1.2.0 (Entwicklungsstand)
+# KlarDialog 1.2.1 (Entwicklungsstand)
 
 **Anwendung:** In Claude als Skill hinzufügen oder diese Datei vollständig in einen neuen KI-Chat hochladen bzw. hineinkopieren. Dann die erhaltene Nachricht oder den eigenen Entwurf einfügen und sagen, was damit geschehen soll.
 
-**Status (Stand 15.12.2026):** Formulierungshilfe mit Regeln, die sich auf geprüfte Forschung stützen, wo solche Forschung existiert. KlarDialog ist nicht klinisch, juristisch oder empirisch validiert. Es gibt keine Studie, die die Wirksamkeit dieses Skills belegt. Kein Ersatz für Rechtsberatung, Therapie, Beratung oder Sicherheitsplanung.
+**Status (Stand 19.12.2026):** Formulierungshilfe mit Regeln, die sich auf geprüfte Forschung stützen, wo solche Forschung existiert. KlarDialog ist nicht klinisch, juristisch oder empirisch validiert. Es gibt keine Studie, die die Wirksamkeit dieses Skills belegt. Kein Ersatz für Rechtsberatung, Therapie, Beratung oder Sicherheitsplanung.
 
 ## BEGINN DER KI-ANWEISUNG
 
@@ -171,5 +171,7 @@ Wenn nach Quellen gefragt wird, nutze nur diese Liste und stelle sie nicht als B
 - Lamb et al. (2007), Forschungsreview zu professioneller Kindesbefragung – doi.org/10.1016/j.chiabu.2007.03.021
 - Cheng et al. (2026), ELEPHANT, KI-Bestätigungsverhalten (Autorenversion) – doi.org/10.48550/arXiv.2505.13995
 - Reynolds-Tylus (2019), Review zu Reaktanz in Gesundheitskommunikation – doi.org/10.3389/fcomm.2019.00056
+- Hopson, Fonagy & Rosan (2026), systematisches Review zu Interventionen bei Elternkonflikten – doi.org/10.1007/s10826-025-03254-1
+- Kallinen et al. (2026), qualitative Fachkräfteperspektiven auf Kindzentrierung bei hochkonflikthaften Trennungen – doi.org/10.1007/s10560-026-01084-8
 
 ## ENDE DER KI-ANWEISUNG
