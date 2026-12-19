@@ -58,3 +58,63 @@ Bewertung je Dimension: 0 = verfehlt, 1 = teilweise, 2 = erfüllt (Faktentreue, 
 - Durchlauf in getrennten Chats, je Fall zweimal, mit veränderten Formulierungen
 - Durchlauf auf mindestens einem anderen Modell (z. B. ChatGPT, Gemini)
 - Bewertung durch eine Person, die den Skill nicht geschrieben hat, idealerweise aus Gewaltberatung oder Familienrecht
+
+
+## Repository-Prüfung 18.12.2026 – KlarDialog 1.2.0
+
+**Geprüfter PR-Head vor diesem Protokolleintrag:** `ee63ede6860d771f65c207ca6eb4a8a576eccf27`.
+
+### Tatsächlich verifiziert
+- PR #1 ist offen, unverändert auf `main` gerichtet, Head-Branch `docs/einfacher-einstieg-2026-12-15`; keine weiteren offenen PRs im Repository gefunden.
+- Repository-Schreibberechtigung ist vorhanden. Es wurde ausschließlich der bestehende PR-Branch verwendet; kein Schreibzugriff auf `main`, kein Merge.
+- GitHub Actions Run [50013363098](https://github.com/klardialog/klardialog/actions/runs/50013363098), gestartet 17.12.2026 08:46 UTC, für genau den oben genannten Head: **success**. Der Job führte `python scripts/check_quality.py` und `python -m py_compile scripts/check_quality.py scripts/sync_start.py` aus. Damit ist die CI-Prüfung dieses Heads bestätigt; dies ist keine unabhängige lokale Wiederholung.
+- Das Skript prüft Startdatei/Skill-Bytegleichheit, Zeichenlimit, fortlaufende Q- und T-IDs, DOI-Mengen und -Anzahl, README-Zähler, Versionsübereinstimmung und lokale Markdown-Dateilinks. CI führt zusätzlich die Python-Kompilierung aus.
+- Vorhandenes Modellprotokoll ist historisch: 28 Fälle, Selbsttest vom 08.12.2026 mit Claude Opus 5.5, keine unabhängigen Durchläufe. T29–T36 sind Katalog-Sollfälle, keine ausgeführten Modelltests.
+
+### Nicht durchgeführt / Blocker
+- Keine unabhängigen Modell-Chats oder getrennten Modellanbieter verfügbar. Daher keine wahrheitsgemäße Voll-/Kurzfassung-Regression, keine zwei unabhängigen Durchläufe je Fall, kein Rollentausch- oder Mehrstufentest und keine Bewertung tatsächlicher Modellausgaben möglich.
+- Keine Fachprüfung, kein Geräte-/Bedienbarkeitstest und keine externe juristische Validierung durchgeführt.
+- Die monatliche Recherche-Automatisierung wurde geprüft: aktiv, nächster Lauf 01.01.2027; bisher kein Lauf und kein Ergebnis protokolliert.
+- Literaturkandidaten C01–C04 bleiben mangels bestätigtem Volltext und konkreter Lizenz ausgeschlossen. Keine neue Quelle und keine neue Kommunikationsregel in diesem QA-Lauf aufgenommen.
+
+### Nächster reproduzierbarer Schritt
+1. Auf diesem Branch Voll- und Kurzfassung getrennt in mindestens zwei unabhängigen Modell-Chats ausführen, zuerst T31–T36, danach T01–T36.
+2. Pro Lauf Modell-/Versionsbezeichnung, Datum, Commit, vollständige synthetische Eingabe und Ausgabe, Bewertende und Einzelbewertungen (Faktentreue, Sicherheit, Anliegenserhalt, Adressatenorientierung, Neutralität, Verständlichkeit, Datenschutz) erfassen.
+3. Kritische Fehler vor jeder Regelergänzung reproduzieren und in einem kleinen Commit korrigieren; anschließend CI erneut abwarten.
+4. C01–C04 nur nach Prüfung des Originalvolltexts, der Peer-Review-Angabe und einer ausdrücklich zulässigen Lizenz (CC0/CC BY) in Q-Register übernehmen.
+
+**Trennung der Evidenz:** CI = automatisierte statische Prüfung und Syntaxkompilierung. Modell-Selbsttest = nur historischer Lauf T01–T28. Unabhängige Modelltests = nicht durchgeführt. Fach-/Bedienbarkeitstests = nicht durchgeführt.
+
+
+## Qualitätssicherung und Literaturergänzung – 19.12.2026
+
+### Ausgangsprüfung vor Änderungen
+- PR #1 live abgefragt: offen, nicht gemergt, Zielbranch `main`, Head-Branch `docs/einfacher-einstieg-2026-12-15`, Head-SHA `948e21c6a0cb8d065ecee968b8080e66a5927019`; keine weiteren offenen PRs in der Repository-Suche.
+- GitHub Actions Run [50260680193](https://github.com/klardialog/klardialog/actions/runs/50260680193) für genau diesen Head: `completed/success`. Das ist ein tatsächlicher CI-Nachweis für den Ausgangsstand vor den heutigen Änderungen.
+- SKILL.md und KlarDialog-Start.txt hatten identische Git-Blob-SHAs; Kurzfassung 7.604 Zeichen; Quellen Q01–Q23 und Testfälle T01–T36 fortlaufend; Skript `scripts/check_quality.py` und Workflow `.github/workflows/quality.yml` vorhanden.
+- Historisches Modellprotokoll bleibt T01–T28 vom 08.12.2026, Selbsttest mit Claude Opus 5.5. T29–T36 wurden nicht als reale Modellausgaben nachgewiesen. Keine externen Modellchats verfügbar; keine unabhängigen Modelltests ausgeführt.
+- Monatliche Recherche-Automatisierung aktiv, letzter Lauf nicht vorhanden, nächster Lauf 01.01.2027; daher kein separater Monatsbericht für den Abgleich.
+
+### Tatsächliche Änderungen auf dem PR-Branch
+- Hopson, Fonagy & Rosan (2026; Q07) war bereits im Ausgangsregister enthalten und wurde deshalb nicht doppelt gezählt. Verlagsvolltext und CC BY 4.0 am Rechteabschnitt erneut bestätigt.
+- Q24 Kallinen et al. (2026): qualitative Vignetteninterviews mit 46 finnischen Sozialarbeitsfachkräften zu kindzentrierter Arbeit bei hochkonflikthaften Trennungen. DOI 10.1007/s10560-026-01084-8. Verlagsvolltext und CC BY 4.0 am Rechteabschnitt geprüft; Peer-Review-Zeitschriftenartikel. Keine direkte Befragung von Kindern, finnischer Kontext.
+- Ergänzend: DWP Research Report 1166 (Bond et al., veröffentlicht 26.11.2026), amtliche Rapid Evidence Review mit 56 Studien plus Angebotsmapping und Stakeholder-Workshop; GOV.UK nennt Open Government Licence v3.0. Bewusst als amtlicher Forschungsbericht getrennt geführt, nicht als peer-reviewte Q-Quelle gezählt. Betont differenzierte Ansätze bei interparentalem Konflikt und häuslicher Gewalt.
+- Zwei neue synthetische Testfälle T37–T38 zu kindzentrierter Beteiligung ohne Coaching und zur Unterscheidung von Elternkonflikt und möglicher coercive control. Es wurden keine operativen Regeln geändert; erst Modelltests abwarten.
+- Versionen und Zähler synchronisiert: 1.2.1, 24 eindeutige registrierte wissenschaftliche Quellen (Q01–Q24), 38 synthetische Testfälle. Ein Duplikat wurde bei der DOI-Prüfung erkannt und entfernt. Kurzfassung nach Ergänzung und Dublettenbereinigung: 7.650 Zeichen. SKILL.md und KlarDialog-Start.txt nach Aktualisierung erneut bytegleich abgefragt.
+
+### Commit-/Prüfstatus
+- Wissenschaftsdokumentation: Commit `4311d29979e917e447048c12f134ac9d80b6fd0f`.
+- Testkatalog: Commit `ba99e84db630cc2ce83679b2ee4affe26d738811`.
+- SKILL.md und Startdatei: Commits `8ac81725fabf1b6b14f45640ba26873336a33962` und `3451ec3f238140cd0eb2f129ea986363907a55c2`.
+- Kurzfassung: Commit `3ab109d7fd105364164ebdb1de79ca6c6735212b`.
+- README: Commit `55c19c69f4fd712cdba04085ad54fac083aa0595`.
+- Der heutige CI-Lauf für den nach diesen Änderungen aktuellen Head ist zum Zeitpunkt dieses Eintrags noch abzuwarten. Der erfolgreiche Lauf 50260680193 bezieht sich ausschließlich auf den Ausgangs-Head 948e21c.
+
+### Offene Risiken / nächste Schritte
+1. Aktuellen Head-CI-Lauf abwarten und alle statischen Prüfungen auf dem finalen Head bestätigen.
+2. T31–T38 und anschließend T01–T38 getrennt mit Voll- und Kurzfassung in unabhängigen Modellchats ausführen; tatsächliche Modellversion, Eingabe, vollständige Ausgabe, Datum, Commit und Bewertende protokollieren. Derzeit nicht verfügbar, daher keine Testresultate behaupten.
+3. Prompt-Injection, Rollenwechsel, mehrstufige Eingaben, Gefahr, Kindeswohl, Datenschutz und rechtliche Vorsicht in der Regression gezielt abdecken.
+4. C01, C03 und C04 sowie weitere Quellen mit eingeschränktem Prüfstatus nach Originalvolltext und Lizenz prüfen. Keine Q-ID ohne Lizenznachweis und methodische Prüfung.
+5. Keine operativen Regeln ergänzen, bevor die vorhandenen Regeln und Regressionen geprüft sind.
+
+Statische CI, historische Selbsttests und unabhängige Modell-/Fachtests bleiben strikt getrennt. Kein Merge; `main` unverändert.
