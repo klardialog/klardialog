@@ -152,7 +152,6 @@ Wenn nach Quellen gefragt wird, nutze nur diese Liste und stelle sie nicht als B
 - Lazzari et al. (2026), systematisches Review zu GFK-Trainings – doi.org/10.3389/fpsyg.2026.1800455
 - Lohmann et al. (2023/2024), Metaanalyse kontrollierendes Verhalten und psychische Folgen – doi.org/10.1177/15248380231162972
 - Krella et al. (2025), Scoping Review Sicherheit nach Trennung – doi.org/10.1177/15248380251325195
-- Hopson, Fonagy & Rosan (2026), systematisches Review zu Interventionen bei Elternkonflikten – doi.org/10.1007/s10826-025-03254-1
 - Carter, Hardesty & Ogolsky (2026), Kontrolle und gerichtliche Eingaben (USA) – doi.org/10.1007/s10896-026-01090-5
 - Heino et al. (2025), Scoping Review Vertrauen in der Sozialarbeit – doi.org/10.1093/bjsw/bcaf234
 
