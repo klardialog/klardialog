@@ -80,7 +80,7 @@ Eine dauerhafte Einrichtung als eigener GPT oder Claude-Skill ist optional. Sieh
 - `KlarDialog-Start.txt` – Einstiegstext zum Kopieren oder Hochladen
 - `ANLEITUNG.md` – Schritt-für-Schritt-Hilfe
 - `SKILL.md` – die Anweisung: 25 Regeln, fünf Aufgabenarten, drei Kommunikationsmodi, geprüfte Hilfenummern
-- `references/WISSENSCHAFT.md` – 25 registrierte wissenschaftliche Quellen (Prüfstatus siehe Datei), Regel-Evidenz-Zuordnung, Grenzen
+- `references/WISSENSCHAFT.md` – 24 registrierte wissenschaftliche Quellen (Prüfstatus siehe Datei), Regel-Evidenz-Zuordnung, Grenzen
 - `references/TESTFAELLE.md` – 38 fiktive Testfälle mit Sollverhalten und Prüfverfahren
 - `references/TESTPROTOKOLL.md` – erster Durchlauf aller 28 Fälle (Selbsttest, kein unabhängiger Test)
 - `KURZFASSUNG_GPT.md` – gekürzte Fassung unter 8000 Zeichen für das Anweisungsfeld eines eigenen GPT in ChatGPT
