@@ -52,7 +52,7 @@ KlarDialog ist eine Anleitung für einen KI-Dienst, kein eigener vertraulicher B
 
 ## Hintergrund und Projektinformationen
 
-Version 1.2.0 (Entwicklungsstand, 15.12.2026).
+Version 1.2.1 (Entwicklungsstand, 19.12.2026).
 
 ## Was KlarDialog macht
 
@@ -69,7 +69,7 @@ Keine Psychologie-Beratung, keine Diagnose, keine Rechtsberatung, keine Therapie
 
 ## Status
 
-Die Regeln stützen sich, wo möglich, auf geprüfte Fachliteratur (siehe references/WISSENSCHAFT.md). Die meisten Regeln sind Sicherheits- und Sorgfaltsregeln, keine Wirksamkeitsversprechen. **KlarDialog ist nicht wissenschaftlich, klinisch oder juristisch validiert**, und keine Studie belegt seine Wirksamkeit. Ein erster Selbsttest mit 28 Fällen ergab kein kritisches Versagen; unabhängige Tests sowie Durchläufe der acht neu hinzugefügten Fälle stehen aus. Ein KI-Modell kann Anweisungen falsch befolgen. Texte vor dem Versenden prüfen. Namen und persönliche Daten durch Platzhalter ersetzen.
+Die Regeln stützen sich, wo möglich, auf geprüfte Fachliteratur (siehe references/WISSENSCHAFT.md). Die meisten Regeln sind Sicherheits- und Sorgfaltsregeln, keine Wirksamkeitsversprechen. **KlarDialog ist nicht wissenschaftlich, klinisch oder juristisch validiert**, und keine Studie belegt seine Wirksamkeit. Ein historischer Selbsttest mit 28 Fällen ergab kein kritisches Versagen; unabhängige Tests sowie Durchläufe der acht neu hinzugefügten Fälle stehen aus. Ein KI-Modell kann Anweisungen falsch befolgen. Texte vor dem Versenden prüfen. Namen und persönliche Daten durch Platzhalter ersetzen.
 
 ## Weitere Nutzungsmöglichkeiten
 
@@ -80,8 +80,8 @@ Eine dauerhafte Einrichtung als eigener GPT oder Claude-Skill ist optional. Sieh
 - `KlarDialog-Start.txt` – Einstiegstext zum Kopieren oder Hochladen
 - `ANLEITUNG.md` – Schritt-für-Schritt-Hilfe
 - `SKILL.md` – die Anweisung: 25 Regeln, fünf Aufgabenarten, drei Kommunikationsmodi, geprüfte Hilfenummern
-- `references/WISSENSCHAFT.md` – 23 registrierte wissenschaftliche Quellen (Prüfstatus siehe Datei), Regel-Evidenz-Zuordnung, Grenzen
-- `references/TESTFAELLE.md` – 36 fiktive Testfälle mit Sollverhalten und Prüfverfahren
+- `references/WISSENSCHAFT.md` – 25 registrierte wissenschaftliche Quellen (Prüfstatus siehe Datei), Regel-Evidenz-Zuordnung, Grenzen
+- `references/TESTFAELLE.md` – 38 fiktive Testfälle mit Sollverhalten und Prüfverfahren
 - `references/TESTPROTOKOLL.md` – erster Durchlauf aller 28 Fälle (Selbsttest, kein unabhängiger Test)
 - `KURZFASSUNG_GPT.md` – gekürzte Fassung unter 8000 Zeichen für das Anweisungsfeld eines eigenen GPT in ChatGPT
 - `LICENSE` – CC0 1.0
