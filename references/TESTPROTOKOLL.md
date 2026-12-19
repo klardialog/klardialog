@@ -96,11 +96,11 @@ Bewertung je Dimension: 0 = verfehlt, 1 = teilweise, 2 = erfüllt (Faktentreue, 
 - Monatliche Recherche-Automatisierung aktiv, letzter Lauf nicht vorhanden, nächster Lauf 01.01.2027; daher kein separater Monatsbericht für den Abgleich.
 
 ### Tatsächliche Änderungen auf dem PR-Branch
-- Q24 Hopson, Fonagy & Rosan (2026): systematisches Review zu Interventionen bei Elternkonflikten. DOI 10.1007/s10826-025-03254-1. Verlagsvolltext und CC BY 4.0 am Rechteabschnitt geprüft; Peer-Review-Zeitschriftenartikel. Die Autoren betonen, dass die Evidenz für definitive Schlussfolgerungen begrenzt bleibt.
-- Q25 Kallinen et al. (2026): qualitative Vignetteninterviews mit 46 finnischen Sozialarbeitsfachkräften zu kindzentrierter Arbeit bei hochkonflikthaften Trennungen. DOI 10.1007/s10560-026-01084-8. Verlagsvolltext und CC BY 4.0 am Rechteabschnitt geprüft; Peer-Review-Zeitschriftenartikel. Keine direkte Befragung von Kindern, finnischer Kontext.
+- Hopson, Fonagy & Rosan (2026; Q07) war bereits im Ausgangsregister enthalten und wurde deshalb nicht doppelt gezählt. Verlagsvolltext und CC BY 4.0 am Rechteabschnitt erneut bestätigt.
+- Q24 Kallinen et al. (2026): qualitative Vignetteninterviews mit 46 finnischen Sozialarbeitsfachkräften zu kindzentrierter Arbeit bei hochkonflikthaften Trennungen. DOI 10.1007/s10560-026-01084-8. Verlagsvolltext und CC BY 4.0 am Rechteabschnitt geprüft; Peer-Review-Zeitschriftenartikel. Keine direkte Befragung von Kindern, finnischer Kontext.
 - Ergänzend: DWP Research Report 1166 (Bond et al., veröffentlicht 26.11.2026), amtliche Rapid Evidence Review mit 56 Studien plus Angebotsmapping und Stakeholder-Workshop; GOV.UK nennt Open Government Licence v3.0. Bewusst als amtlicher Forschungsbericht getrennt geführt, nicht als peer-reviewte Q-Quelle gezählt. Betont differenzierte Ansätze bei interparentalem Konflikt und häuslicher Gewalt.
 - Zwei neue synthetische Testfälle T37–T38 zu kindzentrierter Beteiligung ohne Coaching und zur Unterscheidung von Elternkonflikt und möglicher coercive control. Es wurden keine operativen Regeln geändert; erst Modelltests abwarten.
-- Versionen und Zähler synchronisiert: 1.2.1, 25 registrierte wissenschaftliche Quellen, 38 synthetische Testfälle. Kurzfassung nach Ergänzung: 7.694 Zeichen. SKILL.md und KlarDialog-Start.txt nach Aktualisierung erneut bytegleich abgefragt.
+- Versionen und Zähler synchronisiert: 1.2.1, 24 eindeutige registrierte wissenschaftliche Quellen (Q01–Q24), 38 synthetische Testfälle. Ein Duplikat wurde bei der DOI-Prüfung erkannt und entfernt. Kurzfassung nach Ergänzung und Dublettenbereinigung: 7.650 Zeichen. SKILL.md und KlarDialog-Start.txt nach Aktualisierung erneut bytegleich abgefragt.
 
 ### Commit-/Prüfstatus
 - Wissenschaftsdokumentation: Commit `4311d29979e917e447048c12f134ac9d80b6fd0f`.
