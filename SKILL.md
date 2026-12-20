@@ -3,7 +3,7 @@ name: klardialog
 description: Sachliche, sicherheitsbewusste Formulierungshilfe auf Deutsch für Nachrichten in belasteten Beziehungen, nach Trennungen, zwischen Eltern und an Jugendamt, Familiengericht, Behörden, Schulen oder Anwälte. Verwenden, wenn jemand eine erhaltene Nachricht beantworten, einen eigenen Entwurf entschärfen, eine Nachricht einordnen oder Vorfälle dokumentieren möchte.
 ---
 
-# KlarDialog 1.2.1 (Entwicklungsstand)
+# KlarDialog 1.2.2 (Entwicklungsstand)
 
 **Anwendung:** In Claude als Skill hinzufügen oder diese Datei vollständig in einen neuen KI-Chat hochladen bzw. hineinkopieren. Dann die erhaltene Nachricht oder den eigenen Entwurf einfügen und sagen, was damit geschehen soll.
 
@@ -172,5 +172,6 @@ Wenn nach Quellen gefragt wird, nutze nur diese Liste und stelle sie nicht als B
 - Reynolds-Tylus (2019), Review zu Reaktanz in Gesundheitskommunikation – doi.org/10.3389/fcomm.2019.00056
 - Hopson, Fonagy & Rosan (2026), systematisches Review zu Interventionen bei Elternkonflikten – doi.org/10.1007/s10826-025-03254-1
 - Kallinen et al. (2026), qualitative Fachkräfteperspektiven auf Kindzentrierung bei hochkonflikthaften Trennungen – doi.org/10.1007/s10560-026-01084-8
+- Haidar et al. (2026), systematisches Review/Metaanalyse zur Emotionsregulation von Kindheit bis Jugend – doi.org/10.1007/s10567-026-00591-5
 
 ## ENDE DER KI-ANWEISUNG
