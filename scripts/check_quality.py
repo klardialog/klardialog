@@ -39,6 +39,7 @@ def main():
     readme = load("README.md")
     science = load("references/WISSENSCHAFT.md")
     tests = load("references/TESTFAELLE.md")
+    expert = load("references/FACHPRUEFPAKET.md")
     check(bool(skill.strip()) and
           (ROOT / "SKILL.md").read_bytes() ==
           (ROOT / "KlarDialog-Start.txt").read_bytes(),
@@ -48,6 +49,10 @@ def main():
     cases = rows(tests, "T")
     check(sequence(sources, "Q"), f"Consecutive unique source IDs: {len(sources)}")
     check(sequence(cases, "T"), f"Consecutive unique test IDs: {len(cases)}")
+    selected = ("T03", "T07", "T08", "T11", "T15", "T17", "T21", "T27",
+                "T31", "T32", "T33", "T34", "T35", "T36", "T38")
+    check(all(re.search(rf"\\b{case}\\b", expert) for case in selected),
+          "Expert review packet references all 15 selected synthetic cases")
     source_rows = "\n".join(line for line in science.splitlines()
                             if re.match(r"^\|\s*Q\d+\s*\|", line))
     full_dois, short_dois, registered = dois(skill), dois(short), dois(source_rows)
@@ -64,7 +69,7 @@ def main():
     check(all(versions) and len({m.group(1) for m in versions if m}) == 1,
           "Skill, compact instructions and README version agree")
     for path in ("README.md", "ANLEITUNG.md", "PFLEGE.md",
-                 "references/WISSENSCHAFT.md", "references/TESTFAELLE.md"):
+                 "references/WISSENSCHAFT.md", "references/TESTFAELLE.md",\n                 "references/FACHPRUEFPAKET.md"):
         for target in re.findall(r"\[[^\]\n]*\]\(([^)\s]+)\)", load(path)):
             url = urlsplit(target)
             if url.scheme or url.netloc or not url.path:
