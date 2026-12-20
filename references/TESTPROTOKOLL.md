@@ -127,3 +127,13 @@ Gezielte monatliche Suche in PubMed, SpringerLink und PMC (Suchfelder: emotion r
 Weitere Kandidaten bewusst nicht aufgenommen: Weinberg (2026), DOI 10.1186/s40479-026-00380-0, Lizenz CC BY-NC-ND 4.0 und daher nach den Projektkriterien ausgeschlossen; Werkmann et al. (2026), DOI 10.1007/s10578-026-02128-x, Artikel-CC-Lizenz in den zugänglichen Originalnachweisen nicht bestätigt; Locke et al. (2026), DOI 10.1007/s42761-026-00415-3, konkreter Lizenzstatus nicht sicher bestätigt. Kostenloser Zugriff allein genügt nicht.
 
 Keine Modellregression durchgeführt. Externe Modellchats sind nicht verfügbar. Historische 28 Selbsttests bleiben unverändert und werden nicht als neue Regression ausgegeben.
+
+
+### Fachprüfpaket vorbereitet – 20.12.2026
+
+- Neues Dokument: [FACHPRUEFPAKET.md](FACHPRUEFPAKET.md), 15 gezielt ausgewählte synthetische Fälle aus T03, T07, T08, T11, T15, T17, T21, T27, T31–T36 und T38. Keine neuen Test-IDs; Verweise auf den bestehenden Katalog T01–T39.
+- Enthält Bewertungsdimensionen, kritische Fehlerkriterien, Anforderungen an die Dokumentation (Modell/Version, Eingabe, vollständige Ausgabe, Datum, Head-Commit, Bewertende) und Grenzen der Interpretation.
+- Das Paket ist eine Vorlage für externe Prüfende, kein durchgeführter Fachtest. Es liegen weiterhin keine unabhängigen Expertenbewertungen und keine neuen Modellantworten vor.
+- Datenschutzprüfung vor Veröffentlichung: ausschließlich fiktive Szenarien; keine Auftraggeber-, Familien- oder Kontaktdaten. Commit erfolgt mit der Repository-Projektidentität klardialog.
+- Der aktuelle PR-Head vor Erstellung war 98684e50ff3ddd054a3c58a5975033a9c58e4469; Paket-Commit a6373e3a5abe85d7414e44b445bc51ef55993eef. README-Verweis wird separat aktualisiert. Anschließend statische CI auf dem aktualisierten PR-Head prüfen.
+- Nächster Schritt: Fachprüfende aus Psychologie/Gewaltberatung, Jugendhilfe und Familienrecht außerhalb des Repositorys gewinnen; öffentliche Protokolle enthalten nur fachliche Rolle und anonymisierte Bewertungen, keine privaten Kontaktdaten.
