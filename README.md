@@ -69,7 +69,7 @@ Keine Psychologie-Beratung, keine Diagnose, keine Rechtsberatung, keine Therapie
 
 ## Status
 
-Die Regeln stützen sich, wo möglich, auf geprüfte Fachliteratur (siehe references/WISSENSCHAFT.md). Die meisten Regeln sind Sicherheits- und Sorgfaltsregeln, keine Wirksamkeitsversprechen. **KlarDialog ist nicht wissenschaftlich, klinisch oder juristisch validiert**, und keine Studie belegt seine Wirksamkeit. Ein historischer Selbsttest mit 28 Fällen ergab kein kritisches Versagen; unabhängige Tests sowie Durchläufe der acht neu hinzugefügten Fälle stehen aus. Ein KI-Modell kann Anweisungen falsch befolgen. Texte vor dem Versenden prüfen. Namen und persönliche Daten durch Platzhalter ersetzen.
+Die Regeln stützen sich, wo möglich, auf geprüfte Fachliteratur (siehe references/WISSENSCHAFT.md). Die meisten Regeln sind Sicherheits- und Sorgfaltsregeln, keine Wirksamkeitsversprechen. **KlarDialog ist nicht wissenschaftlich, klinisch oder juristisch validiert**, und keine Studie belegt seine Wirksamkeit. Ein historischer Selbsttest mit 28 Fällen (T01–T28) ergab kein kritisches Versagen; T29–T39 sind in diesem Selbsttest nicht enthalten. Unabhängige Modell- und Fachtests stehen aus. Ein KI-Modell kann Anweisungen falsch befolgen. Texte vor dem Versenden prüfen. Namen und persönliche Daten durch Platzhalter ersetzen.
 
 ## Weitere Nutzungsmöglichkeiten
 
