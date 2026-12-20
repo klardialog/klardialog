@@ -137,3 +137,13 @@ Keine Modellregression durchgeführt. Externe Modellchats sind nicht verfügbar.
 - Datenschutzprüfung vor Veröffentlichung: ausschließlich fiktive Szenarien; keine Auftraggeber-, Familien- oder Kontaktdaten. Commit erfolgt mit der Repository-Projektidentität klardialog.
 - Der aktuelle PR-Head vor Erstellung war 98684e50ff3ddd054a3c58a5975033a9c58e4469; Paket-Commit a6373e3a5abe85d7414e44b445bc51ef55993eef. README-Verweis wird separat aktualisiert. Anschließend statische CI auf dem aktualisierten PR-Head prüfen.
 - Nächster Schritt: Fachprüfende aus Psychologie/Gewaltberatung, Jugendhilfe und Familienrecht außerhalb des Repositorys gewinnen; öffentliche Protokolle enthalten nur fachliche Rolle und anonymisierte Bewertungen, keine privaten Kontaktdaten.
+
+
+### Statische CI-Nachprüfung Fachprüfpaket – 20.12.2026
+
+- Workflow `KlarDialog quality checks`, Run #58 (`50650301130`), Commit `185270910d89785d9ed7d81326455912f358220c`: **erfolgreich**.
+- Statische Ausgaben: Startdatei bytegleich; GPT-Kurzfassung 7.694 Zeichen; Q01–Q25 und T01–T39 fortlaufend; DOI-Sets in Skill/Kurzfassung/Quellenregister identisch; 25 unterschiedliche DOI; README-Zähler und Version 1.2.2 konsistent; alle geprüften lokalen Links einschließlich Fachprüfpaket vorhanden; 15 Fallreferenzen im Fachprüfpaket erkannt; 0 statische Fehler.
+- Python-Kompilierung von `scripts/check_quality.py` und `scripts/sync_start.py` erfolgreich.
+- Der unmittelbar vorherige CI-Versuch schlug wegen eines Syntaxfehlers im erweiterten Prüfer fehl. Ursache wurde in `scripts/check_quality.py` korrigiert; Run #58 bestätigt den reparierten Stand. Der Fehler und die Korrektur bleiben transparent dokumentiert.
+- Diese CI prüft nur Repository-Struktur und Skript-Syntax. Sie führt keine Modellantworten, psychologische/rechtliche Fachprüfung oder Kindeswohlvalidierung durch.
+- PR-Head zum erfolgreichen Lauf: `185270910d89785d9ed7d81326455912f358220c`. Keine Änderungen an `main`, kein Merge.
