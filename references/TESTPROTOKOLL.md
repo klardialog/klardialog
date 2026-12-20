@@ -118,3 +118,12 @@ Bewertung je Dimension: 0 = verfehlt, 1 = teilweise, 2 = erfüllt (Faktentreue, 
 5. Keine operativen Regeln ergänzen, bevor die vorhandenen Regeln und Regressionen geprüft sind.
 
 Statische CI, historische Selbsttests und unabhängige Modell-/Fachtests bleiben strikt getrennt. Kein Merge; `main` unverändert.
+
+
+### Recherchefortschritt 20.12.2026
+
+Gezielte monatliche Suche in PubMed, SpringerLink und PMC (Suchfelder: emotion regulation childhood adolescence, parent-child conflict, parental mental illness, pathological narcissism, coercive control; Publikationen der letzten 30 Tage bzw. jüngste Online-first-Texte). Q25 aufgenommen: Haidar, McAloon & Bulsara (2026), systematisches Review und Metaanalyse, DOI 10.1007/s10567-026-00591-5. Verlagsvolltext geprüft; CC BY 4.0 ausdrücklich auf der Verlagsseite bestätigt. PubMed weist 16 eingeschlossene Review-Studien und 10 Meta-Analysen aus. Übertragbarkeit auf konkrete Trennungsfamilien begrenzt; keine Ursachenzuschreibung an einen Elternteil. T39 ergänzt, ohne operative Regeln zu ändern.
+
+Weitere Kandidaten bewusst nicht aufgenommen: Weinberg (2026), DOI 10.1186/s40479-026-00380-0, Lizenz CC BY-NC-ND 4.0 und daher nach den Projektkriterien ausgeschlossen; Werkmann et al. (2026), DOI 10.1007/s10578-026-02128-x, Artikel-CC-Lizenz in den zugänglichen Originalnachweisen nicht bestätigt; Locke et al. (2026), DOI 10.1007/s42761-026-00415-3, konkreter Lizenzstatus nicht sicher bestätigt. Kostenloser Zugriff allein genügt nicht.
+
+Keine Modellregression durchgeführt. Externe Modellchats sind nicht verfügbar. Historische 28 Selbsttests bleiben unverändert und werden nicht als neue Regression ausgegeben.
