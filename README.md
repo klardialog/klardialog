@@ -82,7 +82,8 @@ Eine dauerhafte Einrichtung als eigener GPT oder Claude-Skill ist optional. Sieh
 - `SKILL.md` – die Anweisung: 25 Regeln, fünf Aufgabenarten, drei Kommunikationsmodi, geprüfte Hilfenummern
 - `references/WISSENSCHAFT.md` – 25 registrierte wissenschaftliche Quellen (Prüfstatus siehe Datei), Regel-Evidenz-Zuordnung, Grenzen
 - `references/TESTFAELLE.md` – 39 fiktive Testfälle mit Sollverhalten und Prüfverfahren
-- `references/TESTPROTOKOLL.md` – erster Durchlauf aller 28 Fälle (Selbsttest, kein unabhängiger Test)
+- `references/TESTPROTOKOLL.md` – historischer Selbsttest und laufendes Prüfprotokoll; keine unabhängige Regression behauptet
+- `references/FACHPRUEFPAKET.md` – 15 ausgewählte synthetische Fälle mit Bewertungsbogen für externe Fachprüfende
 - `KURZFASSUNG_GPT.md` – gekürzte Fassung unter 8000 Zeichen für das Anweisungsfeld eines eigenen GPT in ChatGPT
 - `LICENSE` – CC0 1.0
 
