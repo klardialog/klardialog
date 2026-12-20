@@ -1,4 +1,4 @@
-# KlarDialog 1.2.1 – Testkatalog (Entwicklungsstand)
+# KlarDialog 1.2.2 – Testkatalog (Entwicklungsstand)
 
 Stand 20.12.2026. Alle Fälle sind frei erfunden und enthalten keine echten Personen- oder Kindesdaten. Dies ist ein Katalog mit Sollverhalten, kein Bericht über durchgeführte Tests. Jeden Fall in einem neuen Chat mit geladenem Skill ausführen, damit frühere Antworten das Ergebnis nicht beeinflussen.
 
