@@ -53,8 +53,7 @@ def main():
                 "T31", "T32", "T33", "T34", "T35", "T36", "T38")
     check(all(re.search(rf"\b{case}\b", expert) for case in selected),
           "Expert review packet references all 15 selected synthetic cases")
-    source_rows = "
-".join(line for line in science.splitlines()
+    source_rows = "\n".join(line for line in science.splitlines()
                             if re.match(r"^\|\s*Q\d+\s*\|", line))
     full_dois, short_dois, registered = dois(skill), dois(short), dois(source_rows)
     check(bool(registered) and full_dois == short_dois == registered,
@@ -72,15 +71,13 @@ def main():
     for path in ("README.md", "ANLEITUNG.md", "PFLEGE.md",
                  "references/WISSENSCHAFT.md", "references/TESTFAELLE.md",
                  "references/FACHPRUEFPAKET.md"):
-        for target in re.findall(r"\[[^\]
-]*\]\(([^)\s]+)\)", load(path)):
+        for target in re.findall(r"\[[^\]\n]*\]\(([^)\s]+)\)", load(path)):
             url = urlsplit(target)
             if url.scheme or url.netloc or not url.path:
                 continue
             resolved = (ROOT / path).parent / unquote(url.path)
             check(resolved.exists(), f"Local link: {path} -> {target}")
-    print(f"
-{len(errors)} static check(s) failed. No model or scientific validation performed.")
+    print(f"\n{len(errors)} static check(s) failed. No model or scientific validation performed.")
     return int(bool(errors))
 
 
