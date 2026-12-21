@@ -1,0 +1,26 @@
+name: KlarDialog quality checks
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+      - docs/einfacher-einstieg-2026-12-15
+
+permissions:
+  contents: read
+
+jobs:
+  static-quality:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Run static repository checks
+        run: python scripts/check_quality.py
+      - name: Compile maintenance scripts
+        run: python -m py_compile scripts/check_quality.py scripts/sync_start.py
