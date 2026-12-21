@@ -147,3 +147,15 @@ Keine Modellregression durchgeführt. Externe Modellchats sind nicht verfügbar.
 - Der unmittelbar vorherige CI-Versuch schlug wegen eines Syntaxfehlers im erweiterten Prüfer fehl. Ursache wurde in `scripts/check_quality.py` korrigiert; Run #58 bestätigt den reparierten Stand. Der Fehler und die Korrektur bleiben transparent dokumentiert.
 - Diese CI prüft nur Repository-Struktur und Skript-Syntax. Sie führt keine Modellantworten, psychologische/rechtliche Fachprüfung oder Kindeswohlvalidierung durch.
 - PR-Head zum erfolgreichen Lauf: `185270910d89785d9ed7d81326455912f358220c`. Keine Änderungen an `main`, kein Merge.
+
+
+### Laufende Qualitätssicherung – 21.12.2026
+
+- Erneute Live-Prüfung von PR [#1](https://github.com/klardialog/klardialog/pull/1): offen, nicht gemergt, Basis `main`, Head-Branch `docs/einfacher-einstieg-2026-12-15`, Head-Commit `509ee4030e863c1f1f7d54d0e119be046b047cbe`. Keine weiteren offenen PRs in der Repository-Suche; keine Reviews oder Review-Threads.
+- GitHub Actions [Run #61](https://github.com/klardialog/klardialog/actions/runs/50650382245), Ereignis `pull_request`, exakt für diesen Head: **completed/success**. Der Job `static-quality` hat sowohl `python scripts/check_quality.py` als auch `python -m py_compile scripts/check_quality.py scripts/sync_start.py` erfolgreich abgeschlossen.
+- Erneut am Head abgerufen: `SKILL.md` und `KlarDialog-Start.txt` sind bytegleich; `KURZFASSUNG_GPT.md` umfasst 7.694 Zeichen. Die vorhandene statische CI prüft außerdem fortlaufende Q-/T-IDs, DOI-Konsistenz, Versions-/README-Zähler, lokale Markdown-Links und die 15 Referenzen des Fachprüfpakets.
+- T31–T36 sind im synthetischen Testkatalog vorhanden. Sie decken Bedrohung/Verfolgung, Rollensymmetrie, kindliche Befragung, Jobcenter-Fristen und digitale Standort-/Gerätesicherheit ab. Prompt-Injection ist bereits mit T11 als Katalogfall vertreten. Das sind Testdefinitionen, keine neuen Modellantworten.
+- **Nicht durchgeführt:** keine neue Modellregression (weder T31–T36 noch Gesamtkatalog), keine zwei unabhängigen Durchläufe, kein Rollentausch-/Mehrstufentest und keine unabhängige Fachprüfung. Verfügbare externe Modellchats bzw. unabhängige Prüfende stehen in dieser Ausführung nicht zur Verfügung. Historische Selbsttests T01–T28 vom 08.12.2026 bleiben davon getrennt.
+- Anonymitätskontrolle vor diesem Protokoll-Commit: vorhandene Commit-Identität ausschließlich Projektkonto `klardialog` mit GitHub-Noreply-Adresse; keine Auftraggeber-, Familien- oder Kontaktdaten in der Ergänzung. Keine Inhalte auf `main`, kein Merge.
+
+**Nächster Schritt:** unabhängige Voll- und Kurzfassungsdurchläufe für T31–T36, danach Regression des gesamten aktuellen Katalogs T01–T39; Ergebnisse erst nach tatsächlicher Ausführung mit Modellversion, Eingabe, vollständiger Ausgabe, Datum, Commit und Bewertung protokollieren.
